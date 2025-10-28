@@ -6,6 +6,12 @@
   * [[PanicScene.cs]]
   * [[Player.cs]]
   * [[UIManager.cs]]
+  * [[UIMessagePanel.cs]]
+  * [[UINamePanel.cs]]
+  * [[UINetworkPanel.cs]]
+  * [[UIPlayPanel.cs]]
+  * [[UIResultsPanel.cs]]
+  * [[UISplashScreen.cs]]
   * [[WordListManager.cs]]
 
 
