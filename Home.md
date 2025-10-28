@@ -1,1 +1,1 @@
-Welcome to the GreatMindsGame wiki!
+You have found the GreatMindsGame wiki!
