@@ -2,5 +2,7 @@ You have found the GreatMindsGame wiki!
 
 * [[Welcome]]
 * [[Source Files]]
-  * [[Player.cs]]
+  * [[GameConstants.cs]]
   * [[GameManager.cs]]
+  * [[Player.cs]]
+  * [[UIManager.cs]]
