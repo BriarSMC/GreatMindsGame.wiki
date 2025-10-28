@@ -1,0 +1,1 @@
+Copyright 🄫 2025 by Steven M. Coghill, All files are under [MIT license](https://github.com/BriarSMC/GreatMindsGame/blob/main/LICENSE.txt).
