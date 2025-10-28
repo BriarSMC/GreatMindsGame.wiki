@@ -2,4 +2,4 @@
 * [[Welcome]]
 * [[Source Files]]
   * [[Player.cs]]
-  * [[GameObject.cs]]
+  * [[GameManager.cs]]
