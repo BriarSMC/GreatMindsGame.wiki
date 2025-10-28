@@ -1,4 +1,4 @@
 All [HelpURL()] attributes in the .cs files are here
 
-* [Player.cs](url)
+* [Player.cs](https://github.com/BriarSMC/GreatMindsGame/wiki/Player.cs-HelpURL-Page)
 
