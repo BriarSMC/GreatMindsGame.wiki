@@ -20,4 +20,4 @@ The GM class uses the following files:
 
 GameManager.cs is sort of the _root_ source file. It contains only property, constant and enum definitions. GM contains no method definitions.
 
-[<Prev](https://github.com/BriarSMC/GreatMindsGame/wiki/GameConstants.cs) Page [Next>](https://github.com/BriarSMC/GreatMindsGame/wiki/Player.cs) 
+[<Prev](https://github.com/BriarSMC/GreatMindsGame/wiki/.cs) Page [Next>](https://github.com/BriarSMC/GreatMindsGame/wiki/.cs) 
