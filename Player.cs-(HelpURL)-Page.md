@@ -1,1 +1,0 @@
-1.  Be sure to enable the **Network Object** _Active Scene_ Synchronization property
