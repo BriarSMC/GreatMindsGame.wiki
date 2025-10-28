@@ -5,4 +5,6 @@
   * [[GameManager.cs]]
   * [[Player.cs]]
   * [[UIManager.cs]]
+  * [[WordListManager.cs]]
+
 
